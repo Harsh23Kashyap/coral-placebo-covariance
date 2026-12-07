@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["coral-compare-prefs"],
+  "steps": [
+    {"name": "pick no adaptation as contrast B", "actions": [{"select": ["#pick-b", "wrong-vs-none"]}], "expect": [{"text": ["#row-b-estimate", "1.03"]}, {"text": ["#row-b-margin", "Above"]}]},
+    {"name": "swap contrasts A and B", "actions": [{"click": "#swap"}], "expect": [{"text": ["#row-a-estimate", "1.03"]}, {"text": ["#row-b-estimate", "0.73"]}]},
+    {"name": "step the schematic to the target colour", "actions": [{"click": "button.step[data-step='2']"}], "expect": [{"text": ["#step-caption", "target covariance"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "#methods > summary"}], "expect": [{"visible": "#methods .disclosure-body"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": ".schematic-static"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

@@ -1,0 +1,14 @@
+[project]
+name = "coral-office-caltech-replication"
+version = "0.1.0"
+description = "Python reimplementation of CORAL and the no-adaptation baseline on Office-Caltech10 SURF features"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "scikit-learn==1.7.2",
+    "pytest==9.0.2",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && command env -u SSH_AUTH_SOCK -u CLAUDE_CODE_MESSAGING_TOKEN python3 -m prt heavy -- python3 ./scripts/with_receipt.py ./results/extension-run-1-receipt.json.gz -- ./environment/.venv/bin/python ./scripts/run_extension.py --out ./results/extension-run-1 > ./results/extension-run-1.log 2>&1",
+ "started": "2026-12-02T05:31:41+0530",
+ "finished": "2026-12-02T05:36:47+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-run-1/trials.jsonl",
+  "results/extension-run-1/progress.jsonl",
+  "results/extension-run-1/summary.json",
+  "results/extension-run-1-receipt.json.gz",
+  "results/extension-run-1.log"
+ ],
+ "receipts": 1
+}

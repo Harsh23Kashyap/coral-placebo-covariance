@@ -1,0 +1,62 @@
+{
+  "paper": {
+    "title": "Return of Frustratingly Easy Domain Adaptation",
+    "version": "arXiv 1511.05547v2",
+    "url": "https://arxiv.org/abs/1511.05547v2",
+    "pdf_sha256": "63f38d2cf1e46551afa68993e51d8a73b23b8871bbdad6242a40db46962c770f"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3.1 Formulation and Derivation",
+    "3.2 Algorithm (Algorithm 1, Figure 3)",
+    "3.3 Relationship to Existing Methods",
+    "3.4 Application to Deep Neural Networks",
+    "4 Experiments (setup paragraph)",
+    "4.1 Object Recognition with Shallow Features (Table 1, the reproduced result)",
+    "4.1 Object Recognition with Deep Features (Table 2)",
+    "4.1 A Larger Scale Evaluation (Tables 3 and 4)",
+    "4.2 Sentiment Analysis (Table 5)",
+    "5 Discussion",
+    "6 Conclusion"
+  ],
+  "pages_total": 8,
+  "pages_read": 7,
+  "pages_skimmed": 1,
+  "figures_total": 3,
+  "figures_inspected": [
+    "Figure 3 (page 4): viewed as a rendered page image at 200 dpi. D->A (FT6) sits near 47 percent and D->W (FT7) near 96 percent, both flat across lambda in {0, 0.001, 0.01, 0.1, 1}. Both tasks use Office-31 deep features, not the SURF features of Table 1.",
+    "Algorithm 1 (page 4): viewed as an image and in the LaTeX source.",
+    "Table 1 (page 6): every cell read from the LaTeX source.",
+    "Tables 2, 3, 4 and 5 (pages 6 and 7): read from the LaTeX source.",
+    "Figure 1 (page 1) and Figure 2 (page 2): captions read in the LaTeX source; the images were not viewed. Both are illustrations with no reported numbers."
+  ],
+  "code": {
+    "repo": "https://github.com/VisionLearningGroup/CORAL",
+    "commit": "339844fa3336b74a51a170b6c2848056931c0311",
+    "license": "none (no license file at the root or inside the code zip; the bundled LIBSVM 3.20 has its own BSD-style COPYRIGHT)",
+    "files_read": [
+      {"path": "code/CORAL_Source_Code.zip: CORAL_Source_Code/code/Ex_CORAL.m", "lines": 105},
+      {"path": "code/CORAL_Source_Code.zip: CORAL_Source_Code/code/Ex_CORAL_batch.m", "lines": 18},
+      {"path": "code/CORAL_Source_Code.zip: CORAL_Source_Code/data/README.txt", "lines": 32},
+      {"path": "README.md", "lines": 67},
+      {"path": "code/README.md", "lines": 1},
+      {"path": "code/CORAL_Source_Code.zip: CORAL_Source_Code/libsvm-3.20/README (lines 136 to 137 only, default kernel type)", "lines": 2}
+    ]
+  },
+  "excluded": [
+    {"path": "PDF page 8 and the end of page 7 (acknowledgments and reference list)", "reason": "skimmed; nothing is claimed from them"},
+    {"path": "code/CORAL_Source_Code.zip: CORAL_Source_Code/libsvm-3.20/ (all other files)", "reason": "bundled third-party library; the reproduction uses the LIBSVM inside scikit-learn"},
+    {"path": "code/D-CORAL.zip and code/D-CORAL_Office31.zip", "reason": "Deep CORAL Caffe code, not part of the reproduced result"},
+    {"path": "dataset/Office31_Deep_Feature and dataset/Cross-Dataset-Testbed_SubSampled", "reason": "data for Tables 2 and 4, not for Table 1"}
+  ],
+  "open_questions": [
+    "DSLR source sample size: the paper samples 8 labeled source images per class for DSLR, but Ex_CORAL.m sets nPerClass = 20 for every source and caps it at the class size. DSLR classes hold 8 to 24 images, so the code takes 8 to 20 per class. Which setting produced Table 1?",
+    "No-adaptation baseline kernel: the paper calls the base classifier a linear SVM. LinAccuracy in Ex_CORAL.m calls svmtrain without -t, and the bundled LIBSVM README gives 2 (RBF) as the default kernel type. Did the published NA row use an RBF kernel?",
+    "CORAL classifier: the paper trains on transformed source features Xs*A. Ex_CORAL.m trains a precomputed-kernel SVM with K_train = Xr*A*Xr' and tests with Xr*A*Xt'. The training kernel is not the Gram matrix of the transformed features, which would be Xr*A*A'*Xr'. Which variant matches Table 1?",
+    "Randomness: MATLAB randperm is unseeded in Ex_CORAL.m, and Table 1 reports means over 20 trials with no spread, so the rerun tolerance has to be set from our own trial-to-trial spread.",
+    "C selection: the code picks C by 2-fold cross-validation on the source sample, over {0.001, ..., 10000} for CORAL and {0.001, ..., 100} for NA. The paper only cites the model selection approach of the SA paper."
+  ]
+}

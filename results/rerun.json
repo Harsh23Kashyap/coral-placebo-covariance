@@ -1,0 +1,108 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, no rebuild); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX set to an empty never-created directory so no existing __pycache__ was read; SSH_AUTH_SOCK and CLAUDE_CODE_MESSAGING_TOKEN unset",
+ "commands": [
+  "cd ../../toolkit && command env -u SSH_AUTH_SOCK -u CLAUDE_CODE_MESSAGING_TOKEN PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=./results/rerun-1-no-pycache python3 -B -m prt heavy -- /bin/bash -c \"echo slot acquired \\$(date +%FT%T%z); python3 -B ./scripts/with_receipt.py ./results/rerun-1-receipt.json.gz -- ./environment/.venv/bin/python -B ./scripts/run_extension.py --out ./results/rerun-1 > ./results/rerun-1.log 2>&1; echo extension exit \\$? at \\$(date +%FT%T%z); python3 -B ./scripts/with_receipt.py ./results/rerun-1-baseline-dev-receipt.json.gz -- ./environment/.venv/bin/python -B ./scripts/run_baseline_dev.py --out ./results/rerun-1-baseline-dev --trials 5 > ./results/rerun-1-baseline-dev.log 2>&1; echo baseline exit \\$? at \\$(date +%FT%T%z)\" >> ./results/rerun-1-queue.log 2>&1",
+  "cd . && python3 -B validate/compare_rerun.py --rerun results/rerun-1 --baseline-rerun results/rerun-1-baseline-dev --command <rerun command> --command <this command>"
+ ],
+ "inputs": {
+  "results/extension-run-1/trials.jsonl": "476de88ba121448db8c82d1d698c61e341d2b90d559bfaca56f7946cc71523a1",
+  "results/rerun-1/trials.jsonl": "476de88ba121448db8c82d1d698c61e341d2b90d559bfaca56f7946cc71523a1",
+  "results/extension-run-1/summary.json": "3afd23b43ab07fd96f390a526a30aa50ca35554a2a750703847677fb76012f57",
+  "results/rerun-1/summary.json": "687b219eb65430d78efd473a8e9bc99b44540b0466fd4cfde3f3753327e44069"
+ },
+ "compared": [
+  "trials.jsonl: every field of every row (NA, CORAL and both placebo arms: accuracy, chosen C, n_train, n_test, n_cov, residuals, discordant counts, placebo_mean)",
+  "summary.json: every field except seconds",
+  "results/baseline-dev/trials.jsonl: every field of every row (all 4 arms plus the 2 DSLR 20-per-class arms: accuracy, chosen C, cross-validation accuracy, n_train)"
+ ],
+ "excluded_fields": [
+  "summary.json seconds",
+  "progress.jsonl seconds",
+  "receipt seconds",
+  "run logs (numpy matmul RuntimeWarning lines on stderr; counted, not compared)"
+ ],
+ "log_runtime_warning_lines": {
+  "results/extension-run-1.log": 8622,
+  "results/rerun-1.log": 8571,
+  "results/baseline-dev.log": 852,
+  "results/rerun-1-baseline-dev.log": 849
+ },
+ "tolerances": {
+  "primary_estimate_points": 0.05,
+  "decision": "identical",
+  "trials_over_one_test_image_in_any_arm": 1,
+  "baseline_dev_twelve_shift_mean_points": 0.05
+ },
+ "result": {
+  "rows": [
+   240,
+   240
+  ],
+  "all_compared_fields_identical": true,
+  "trials_jsonl_byte_identical": true,
+  "differing_trial_fields": 0,
+  "trials_with_any_accuracy_change": 0,
+  "trials_over_one_test_image": 0,
+  "primary_estimate_gap": 0.0,
+  "decision": [
+   "tie: no target-specific gain",
+   "tie: no target-specific gain"
+  ],
+  "matched": true
+ },
+ "baseline_dev": {
+  "original": "results/baseline-dev/trials.jsonl",
+  "rerun": "results/rerun-1-baseline-dev/trials.jsonl",
+  "inputs": {
+   "results/baseline-dev/trials.jsonl": "0dd0d17b17a0ad475e3a9ed27332bc7184f3ac627b746d5b85cbe26b05bf243a",
+   "results/rerun-1-baseline-dev/trials.jsonl": "0dd0d17b17a0ad475e3a9ed27332bc7184f3ac627b746d5b85cbe26b05bf243a"
+  },
+  "rows": [
+   60,
+   60
+  ],
+  "arms": [
+   "coral_kernel_code",
+   "coral_linear",
+   "coral_linear_d20",
+   "na_linear",
+   "na_linear_d20",
+   "na_rbf_code"
+  ],
+  "all_compared_fields_identical": true,
+  "differing_trial_fields": 0,
+  "trials_over_one_test_image": 0,
+  "twelve_shift_means": {
+   "coral_kernel_code": [
+    45.79028949394033,
+    45.79028949394033
+   ],
+   "coral_linear": [
+    45.43398354714649,
+    45.43398354714649
+   ],
+   "coral_linear_d20": [
+    52.306295694348655,
+    52.306295694348655
+   ],
+   "na_linear": [
+    43.514460133232454,
+    43.514460133232454
+   ],
+   "na_linear_d20": [
+    46.93289823375918,
+    46.93289823375918
+   ],
+   "na_rbf_code": [
+    39.984952010912345,
+    39.984952010912345
+   ]
+  },
+  "largest_mean_gap": 0.0,
+  "matched": true,
+  "differences": []
+ },
+ "matched": true,
+ "differences": []
+}

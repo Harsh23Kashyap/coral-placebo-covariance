@@ -1,0 +1,290 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Over 240 trials on the 12 Office-Caltech10 shifts, CORAL beat a placebo covariance from the wrong domain by 0.73 points (95 percent interval 0.48 to 0.98).",
+   "display_values": [
+    "240",
+    "12",
+    "0.73",
+    "95",
+    "0.48",
+    "0.98"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-run-1/summary.json#/primary/estimate",
+    "results/extension-run-1/summary.json#/primary/ci95",
+    "results/rerun.json#/result/matched"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The registered decision is a tie: the interval sits inside the 1.0-point equivalence margin, so the predicted drop of at least 1.0 point was not found.",
+   "display_values": [
+    "1.0"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-run-1/summary.json#/decision",
+    "PROTOCOL.md#Analysis plan"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The interval's half-width is 0.25 points, under the 0.5-point precision floor set before the run.",
+   "display_values": [
+    "0.25",
+    "0.5"
+   ],
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/recomputed/ci95",
+    "PROTOCOL.md#Evaluation cohort"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "CORAL beat the placebo on 8 of 12 shifts and in 159 of 240 trials.",
+   "display_values": [
+    "8",
+    "12",
+    "159",
+    "240"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-run-1/summary.json#/primary/shifts_positive",
+    "results/extension-validation.json#/recomputed/diagnostic_counts/coral_above_placebo_trials"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Against a linear SVM with no adaptation, CORAL gained 1.76 points (1.46 to 2.06) and the placebo 1.03 points (0.79 to 1.27).",
+   "display_values": [
+    "1.76",
+    "1.46",
+    "2.06",
+    "1.03",
+    "0.79",
+    "1.27"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-run-1/summary.json#/secondary/coral_minus_na",
+    "results/extension-run-1/summary.json#/secondary/placebo_minus_na"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "CORAL beat no adaptation on 12 of 12 shifts, the ordering the paper reports.",
+   "display_values": [
+    "12"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-run-1/summary.json#/secondary/coral_minus_na/shifts_positive",
+    "BASELINE_FIDELITY.md#Reported"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Arm means over 240 trials: no adaptation 43.32, placebo 44.35, CORAL 45.09 percent.",
+   "display_values": [
+    "240",
+    "43.32",
+    "44.35",
+    "45.09"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-validation.json#/recomputed/diagnostic_counts/arm_means"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The paper's Table 1 reports 12-shift averages of 37.8 for no adaptation and 46.7 for CORAL, a gap of 8.9 points; our linear no-adaptation baseline is 5.5 points above its printed value, outside the 3.0-point tolerance, and our CORAL is 1.6 points below, inside it.",
+   "display_values": [
+    "1",
+    "12",
+    "37.8",
+    "46.7",
+    "8.9",
+    "5.5",
+    "3.0",
+    "1.6"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Reported",
+    "BASELINE_FIDELITY.md#Tolerance",
+    "results/extension-validation.json#/recomputed/diagnostic_counts/arm_means"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The released code's default RBF kernel for no adaptation gave 39.98 on a 60-trial development slice, close to the printed 37.8.",
+   "display_values": [
+    "39.98",
+    "60",
+    "37.8"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Verdict",
+    "results/rerun.json#/baseline_dev"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "In 40 of 480 placebo pairs, all on D->A and D->C, the placebo covariance came within an alignment residual of 0.5 of the target; without those 2 shifts the result is 0.70 points (0.41 to 0.99).",
+   "display_values": [
+    "40",
+    "480",
+    "0.5",
+    "2",
+    "0.70",
+    "0.41",
+    "0.99"
+   ],
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/extension-validation.json#/recomputed/diagnostic_counts/close_pairs",
+    "results/extension-run-1/summary.json#/secondary/primary_without_close_shifts"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Cross-validation picked C = 0.001 or 0.01 in every arm and trial, and 0.001 is the lowest value in the grid.",
+   "display_values": [
+    "0.001",
+    "0.01"
+   ],
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/extension-validation.json#/recomputed/diagnostic_counts/c_counts"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A separately written validator recomputed the result from the trial records: 17 of 17 checks passed and 8 of 8 planted corruptions were rejected.",
+   "display_values": [
+    "17",
+    "8"
+   ],
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/passed",
+    "results/extension-validation.json#/corruption_tests"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A clean rerun reproduced all 240 trial records byte for byte, with the same decision.",
+   "display_values": [
+    "240"
+   ],
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/result/trials_jsonl_byte_identical",
+    "results/rerun.json#/result/decision"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Not run: the placebo test with the code's RBF kernel, its kernel CORAL or deep features, and the other Table 1 methods.",
+   "display_values": [
+    "1"
+   ],
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md#Validation scope",
+    "PROTOCOL.md#Unrun"
+   ]
+  }
+ ],
+ "contrasts": [
+  {
+   "id": "target-vs-wrong",
+   "name": "CORAL with the target covariance against CORAL with a wrong domain's covariance",
+   "short": "Target against wrong-domain covariance",
+   "arms": [
+    "coral",
+    "placebo"
+   ],
+   "basis": "240 trials on 12 shifts",
+   "label": "clean rerun",
+   "estimate": "0.73",
+   "low": "0.48",
+   "high": "0.98",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "source": "results/extension-run-1/summary.json#/primary"
+  },
+  {
+   "id": "target-vs-wrong-without-close",
+   "name": "The same contrast without D->A and D->C, where the wrong-domain covariance came close to the target",
+   "short": "The same, without D->A and D->C",
+   "arms": [
+    "coral",
+    "placebo"
+   ],
+   "basis": "the same run, D->A and D->C left out",
+   "label": "authored diagnostic",
+   "estimate": "0.70",
+   "low": "0.41",
+   "high": "0.99",
+   "claim_ids": [
+    "C10"
+   ],
+   "source": "results/extension-run-1/summary.json#/secondary/primary_without_close_shifts"
+  },
+  {
+   "id": "coral-vs-none",
+   "name": "CORAL with the target covariance against no adaptation",
+   "short": "CORAL against no adaptation",
+   "arms": [
+    "coral",
+    "none"
+   ],
+   "basis": "240 trials on 12 shifts",
+   "label": "clean rerun",
+   "estimate": "1.76",
+   "low": "1.46",
+   "high": "2.06",
+   "claim_ids": [
+    "C5",
+    "C6"
+   ],
+   "source": "results/extension-run-1/summary.json#/secondary/coral_minus_na"
+  },
+  {
+   "id": "wrong-vs-none",
+   "name": "CORAL with a wrong domain's covariance against no adaptation",
+   "short": "Wrong-domain covariance against no adaptation",
+   "arms": [
+    "placebo",
+    "none"
+   ],
+   "basis": "240 trials on 12 shifts",
+   "label": "clean rerun",
+   "estimate": "1.03",
+   "low": "0.79",
+   "high": "1.27",
+   "claim_ids": [
+    "C5"
+   ],
+   "source": "results/extension-run-1/summary.json#/secondary/placebo_minus_na"
+  }
+ ],
+ "margin": "1.0",
+ "decision": "tie: no target-specific gain",
+ "summary_sha256": "3afd23b43ab07fd96f390a526a30aa50ca35554a2a750703847677fb76012f57",
+ "data_sha256": "2c0d9a895095ea2635eb6e78d5b3ddb6f00ed699f19d8b5b35798df9d6a03434"
+}

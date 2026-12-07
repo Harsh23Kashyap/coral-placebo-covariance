@@ -1,0 +1,1705 @@
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:54: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:54: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear_d20", cd.svm_features(xs20 @ a20, ys20, xt, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./src/coral_da.py:42: RuntimeWarning: divide by zero encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: overflow encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:42: RuntimeWarning: invalid value encountered in matmul
+  return (v * w ** p) @ v.T
+./src/coral_da.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: overflow encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./src/coral_da.py:51: RuntimeWarning: invalid value encountered in matmul
+  return sym_power(reg_cov(xs, lam), -0.5) @ color_half
+./scripts/run_baseline_dev.py:45: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: overflow encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:45: RuntimeWarning: invalid value encountered in matmul
+  put("coral_linear", cd.svm_features(xs @ a, ys, xt, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: divide by zero encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: overflow encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+./scripts/run_baseline_dev.py:47: RuntimeWarning: invalid value encountered in matmul
+  put("coral_kernel_code", cd.svm_precomputed(xs @ a @ xs.T, ys, xt @ a.T @ xs.T, cd.C_GRID_CORAL, cv_seed))
+{"out": "./results/baseline-dev", "trials_per_shift": 5, "seconds": 36.2}

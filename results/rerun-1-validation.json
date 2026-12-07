@@ -1,0 +1,228 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/rerun-1/trials.jsonl": "476de88ba121448db8c82d1d698c61e341d2b90d559bfaca56f7946cc71523a1",
+  "results/rerun-1/summary.json": "687b219eb65430d78efd473a8e9bc99b44540b0466fd4cfde3f3753327e44069",
+  "results/rerun-1/progress.jsonl": "f63642acf4c4907c44a812275657d6c76ed7f947fc82c1e83fd6cc5d7d71f33e",
+  "PROTOCOL.md": "bf2161ab64864b0cd92e23430dfa3db4ce49abc3dae67ef7359e6f4e02227fc1",
+  "results/rerun-1-receipt.json.gz": "e890043e432e1ff2f9b698e5c1300b961ad5a75f285cacde45996706f77a097e"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "membership: 12 shifts x 20 trials, protocol order, no duplicates",
+   "ok": true,
+   "detail": "240 rows, 240 distinct (shift, trial) pairs"
+  },
+  {
+   "name": "progress.jsonl lists the same trials in the same order",
+   "ok": true,
+   "detail": "240 progress rows"
+  },
+  {
+   "name": "progress timestamps never decrease",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per-trial identities (sizes, splits, grids, whole-image accuracies, discordant arithmetic, placebo mean)",
+   "ok": true,
+   "detail": "240 rows clean"
+  },
+  {
+   "name": "primary endpoint matches summary.json",
+   "ok": true,
+   "detail": "recomputed 0.731754, reported 0.731754"
+  },
+  {
+   "name": "reported interval uses a z that rounds to the protocol's 1.96",
+   "ok": true,
+   "detail": "reported bounds imply z 1.959964; with z 1.96 the bounds differ by 4.54e-06 points"
+  },
+  {
+   "name": "discordant predictions match",
+   "ok": true,
+   "detail": "recomputed 29916, reported 29916"
+  },
+  {
+   "name": "decision follows the protocol rules",
+   "ok": true,
+   "detail": "recomputed 'tie: no target-specific gain', reported 'tie: no target-specific gain'"
+  },
+  {
+   "name": "CORAL minus NA matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "placebo minus NA matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "shifts with a placebo residual under 0.5 match",
+   "ok": true,
+   "detail": "D->A, D->C"
+  },
+  {
+   "name": "primary without the close shifts matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort size and seed fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage-9 diagnostic counts in CONTINUATION.md",
+   "ok": true,
+   "detail": "CORAL above placebo 159/240, ties 2, residual under 0.5 40/480, means NA 43.32 placebo 44.35 CORAL 45.09"
+  },
+  {
+   "name": "sealed files unchanged (sha256 against results/freeze.json)",
+   "ok": true,
+   "detail": "8 files match"
+  },
+  {
+   "name": "SURF data files match FEASIBILITY.md sha256",
+   "ok": true,
+   "detail": "4 of 4 match"
+  },
+  {
+   "name": "receipt: exit 0, not timed out, printed result equals summary.json",
+   "ok": true,
+   "detail": "returncode 0, 222.316 s"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two trials (swap rows 0 and 1)",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 shifts x 20 trials, protocol order, no duplicates",
+    "progress.jsonl lists the same trials in the same order"
+   ]
+  },
+  {
+   "name": "score change: one CORAL accuracy up by one test image",
+   "rejected": true,
+   "failed_checks": [
+    "per-trial identities (sizes, splits, grids, whole-image accuracies, discordant arithmetic, placebo mean)",
+    "primary endpoint matches summary.json",
+    "CORAL minus NA matches",
+    "primary without the close shifts matches"
+   ]
+  },
+  {
+   "name": "membership: drop shift W->D",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 shifts x 20 trials, protocol order, no duplicates",
+    "progress.jsonl lists the same trials in the same order",
+    "primary endpoint matches summary.json",
+    "discordant predictions match",
+    "CORAL minus NA matches",
+    "placebo minus NA matches",
+    "primary without the close shifts matches",
+    "stage-9 diagnostic counts in CONTINUATION.md"
+   ]
+  },
+  {
+   "name": "membership: trial row 45 replaced by a copy of row 44",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 shifts x 20 trials, protocol order, no duplicates",
+    "progress.jsonl lists the same trials in the same order",
+    "primary endpoint matches summary.json",
+    "discordant predictions match",
+    "CORAL minus NA matches",
+    "placebo minus NA matches",
+    "primary without the close shifts matches",
+    "stage-9 diagnostic counts in CONTINUATION.md"
+   ]
+  },
+  {
+   "name": "label flip: CORAL and placebo arms swapped on D->W",
+   "rejected": true,
+   "failed_checks": [
+    "per-trial identities (sizes, splits, grids, whole-image accuracies, discordant arithmetic, placebo mean)",
+    "primary endpoint matches summary.json",
+    "CORAL minus NA matches",
+    "placebo minus NA matches",
+    "primary without the close shifts matches",
+    "stage-9 diagnostic counts in CONTINUATION.md"
+   ]
+  },
+  {
+   "name": "label flip: one A->W row relabelled C->W",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 shifts x 20 trials, protocol order, no duplicates",
+    "progress.jsonl lists the same trials in the same order",
+    "per-trial identities (sizes, splits, grids, whole-image accuracies, discordant arithmetic, placebo mean)",
+    "primary endpoint matches summary.json",
+    "CORAL minus NA matches",
+    "placebo minus NA matches",
+    "primary without the close shifts matches"
+   ]
+  },
+  {
+   "name": "label flip: decision rewritten to target-specific gain",
+   "rejected": true,
+   "failed_checks": [
+    "decision follows the protocol rules"
+   ]
+  },
+  {
+   "name": "label flip: placebo domain keys swapped on one row",
+   "rejected": true,
+   "failed_checks": [
+    "per-trial identities (sizes, splits, grids, whole-image accuracies, discordant arithmetic, placebo mean)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.7317538642918127,
+  "se": 0.12609868001979582,
+  "ci95": [
+   0.4846004514530129,
+   0.9789072771306124
+  ],
+  "decision": "tie: no target-specific gain",
+  "discordant_predictions": 29916,
+  "shifts_positive": 8,
+  "coral_minus_na": 1.7612030747149952,
+  "placebo_minus_na": 1.0294492104231825,
+  "close_shifts": [
+   "D->A",
+   "D->C"
+  ],
+  "primary_without_close_shifts": 0.702238983155228,
+  "diagnostic_counts": {
+   "coral_above_placebo_trials": 159,
+   "ties": 2,
+   "close_pairs": 40,
+   "arm_means": {
+    "na": 43.324687207723386,
+    "placebo": 44.35413641814657,
+    "coral": 45.08589028243838
+   },
+   "c_counts": {
+    "na": {
+     "0.01": 212,
+     "0.001": 28
+    },
+    "coral": {
+     "0.01": 222,
+     "0.001": 18
+    },
+    "placebo": {
+     "0.01": 424,
+     "0.001": 56
+    }
+   }
+  }
+ }
+}
