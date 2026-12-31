@@ -2,6 +2,9 @@
 
 An independent reproduction and placebo test of CORAL from "Return of Frustratingly Easy Domain Adaptation" (Sun, Feng and Saenko, AAAI 2016, arXiv 1511.05547v2), with a small static site that shows the result.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/coral-placebo-covariance/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/coral-placebo-covariance)
+
 ## The question
 
 CORAL aligns a source domain to a target domain by whitening the source features and re-coloring them with the target's covariance. If the target's own covariance is what helps, swapping in the covariance of an unrelated domain (a placebo) should cost accuracy. The registered hypothesis predicted a drop of at least 1.0 point.
