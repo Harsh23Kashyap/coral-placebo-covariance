@@ -59,7 +59,7 @@ function render(data: Data): void {
   app.innerHTML = nbHyphen(`
   <section class="hero" aria-labelledby="question">
     <div class="hero-text">
-      <h1 id="question">How much accuracy does CORAL gain from the target’s own covariance?</h1>
+      <h1 id="question">Does the choice of target covariance matter for CORAL?</h1>
       <p class="lead">CORAL (Sun, Feng and Saenko) adapts a classifier to a new image domain by matching second-order statistics: it whitens the source features and re-colors them with the target's covariance. The paper's Table 1 reports 12-shift averages on Office-Caltech10 of 46.7 for CORAL and 37.8 for no adaptation.</p>
       <p>We asked whether a covariance from the wrong domain does almost as well. In our run of 240 trials on the same 12 shifts, the target's covariance beat a wrong domain's by ${saved.estimate} points (95 percent interval ${saved.low} to ${saved.high}). The registered prediction was a drop of at least ${data.margin} point. The interval sits inside that margin, so the registered decision is a tie.</p>
       <p>In our reproduction with a linear SVM, the ordering the paper reports held: CORAL beat no adaptation on 12 of 12 shifts.</p>

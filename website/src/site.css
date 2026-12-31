@@ -159,3 +159,10 @@ summary:hover { color: var(--accent); }
 }
 
 .pair-status { margin: 0 0 0.5rem; font-size: 0.875rem; }
+
+@media (max-width: 480px) {
+  main :is(h1, h2, p, a, code) { overflow-wrap: anywhere; }
+  .pickers label { min-width: 0; max-width: 100%; overflow: clip; }
+  .pickers select { width: 100%; min-width: 0; min-height: 1.65em; }
+  .pickers select:focus-visible { outline-offset: -3px; }
+}
